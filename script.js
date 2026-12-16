@@ -1,4 +1,4 @@
-let books = JSON.parse(localStorage.getItem("books"));
+let books = JSON.parse(localStorage.setItem("books"));
 
 if (books === null) {
   books = [
