@@ -2,8 +2,8 @@ let books = JSON.parse(localStorage.getItem("books"));
 
 if (books === null) {
   books = [
-    { title: "Atomic Habits", author: "James Clear", status: "Reading" },
-    { title: "The Alchemist", author: "Paulo Coelho", status: "Completed" }
+    { title: "Atomic Habits", author: "James Clear", status: "Want to Read" },
+    { title: "The Alchemist", author: "Paulo Coelho", status: "Want to Read" }
   ];
 }
 
