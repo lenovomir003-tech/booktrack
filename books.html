@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Books | BookTrack</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <a class="logo" href="index.html">BookTrack</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="add.html">Add Book</a>
+        <a href="books.html" class="active" aria-current="page">My Books</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>My books</h1>
+    <div class="tools">
+      <div>
+        <label for="search">Search by title</label>
+        <input type="search" id="search">
+      </div>
+      <div>
+        <label for="filter">Reading status</label>
+        <select id="filter">
+          <option>All</option>
+          <option>Want to Read</option>
+          <option>Reading</option>
+          <option>Completed</option>
+        </select>
+      </div>
+    </div>
+    <p id="empty"></p>
+    <ul id="book-list" class="book-grid"></ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BookTrack, Mir Omar</p>
+  </footer>
+</body>
+</html>

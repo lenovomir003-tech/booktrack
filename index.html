@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | BookTrack</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <a class="logo" href="index.html">BookTrack</a>
+      <nav>
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="add.html">Add Book</a>
+        <a href="books.html">My Books</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Your reading list, on one shelf</h1>
+      <p>Save the books you want to read, follow what you are reading now and remember what you finished.</p>
+      <a class="button" href="add.html">Add a book</a>
+      <div class="shelf" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat want"><strong id="count-want">0</strong> Want to Read</div>
+      <div class="stat reading"><strong id="count-reading">0</strong> Reading</div>
+      <div class="stat completed"><strong id="count-completed">0</strong> Completed</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BookTrack, Mir Omar</p>
+  </footer>
+</body>
+</html>
