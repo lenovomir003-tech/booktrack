@@ -1,4 +1,4 @@
-let books = JSON.parse(localStorage.setItem("books"));
+let books = JSON.parse(localStorage.getItem("my-books-v2"));
 
 if (books === null) {
   books = [
@@ -8,7 +8,7 @@ if (books === null) {
 }
 
 function saveBooks() {
-  localStorage.setItem("books", JSON.stringify(books));
+  localStorage.setItem("my-books-v2", JSON.stringify(books));
 }
 
 function countStatus(status) {
